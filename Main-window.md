@@ -1,0 +1,1 @@
+Info on main windows, explaining fields and functionality
