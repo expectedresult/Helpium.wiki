@@ -1,5 +1,5 @@
 # What is Helpium?
-A GUI helper for finding and interacting with web elements.
+Helpium is a GUI helper for finding and interacting with web elements.
 
 ## Background
 A simple GUI was created to help creating automated scripts and debugging any issues you may encounter. This takes away the need to keep re-running your scripts and setting numerous debug points.
