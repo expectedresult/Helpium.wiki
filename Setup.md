@@ -1,20 +1,24 @@
-There are two ways you can use Helpium
+# Setup
+As Chrome needs to be started with the remote debugging port, you have two options on how to use Helpium.
 
-First
+## Option one (recommended)
+Configuring Chrome to always start with the debugging port and leaving the settings to their defaults. This will allow you to be able to connect to any Chrome window at any point.
 
-Helpium is pre-configured to use your Chrome user data profile by default.
-Debugging port is set to 9222.
-If you have a Chrome shortcut on your desktop, remove this, and unpin Chrome from the taskbar.
-On the Helpium app, use the create shortcut functionality.
-Close all Chrome windows, click on the newly created shortcut, pin Chrome to taskbar.
+### Configuration
+* Start Helpium and leave all settings as the default values.
+* In Helpium, click on the 'Create Shortcut' button. This will create a shortcut called 'Google Chrome' and place this on your desktop.
+* Unpin Chrome from your Windows taskbar and close any instance of Chrome which is open.
+* Using the newly created shortcut, start Chrome.
+* Pin Chrome to the taskbar.
 
-When using the shortcut or clicking Chrome on the taskbar, Chrome will be opened with the debugging option enabled. This allows you to use Helpium at any point with your Chrome window.
+Whenever Chrome is started via the shortcut, taskbar or within Helpium, it will be started with the remote debugging port.
 
-Pros/cons
+## Option two
+You are able to configure Helpium to use a separate data profile from the default in Chrome. The downside of this is you aren't able to connect to your default Chrome instance. You have to ensure you start an instance of Chrome with your settings to connect to.
 
-Second
-Different profile.
-Can start browser from app or cmd line.
+### Configuration
+* Start Helpium and in the settings window, change the 'User Data Location' from 'C:\Users\%username%\AppData\Local\Google\Chrome\User Data' to 'C:\Users\%username%\AppData\Local\Google\Chrome\Helpium'.
+* You can keep the debugging port to the default or change this if you wish.
+* In Helpium, click on the 'Start Browser' button.
 
-pros/cons
-Have to start chrome separately and navigate to the page you want to interact with.
+This will start a Chrome instance using the new profile called 'Helpium' which will be treated separately from the default Chrome instance. You will have to start Chrome from Helpium, or via the command line using the debugging port and user data profile you've set.
