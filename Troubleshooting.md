@@ -1,8 +1,8 @@
-This page will detail some common fixes for issues you may encounter. If you have a problem which can't be helped with the fixes below, please raise an issue.
+This page will detail some common fixes for issues you may encounter. If you have a problem that can't be helped with the fixes below, please raise an issue.
 
 ### ChromeDriver incompatibility issue:
 If the Chrome and the ChromeDriver version is incompatible, you'll see the following error:  
-<insert image here>
+![ChromeDriver incompatibility error](https://github.com/expectedresult/Helpium/blob/master/Images/ChromeDriverIncompatibilityError.png)  
 To fix this issue you will need to download and add a compatible ChromeDriver. Visit the [Update ChromeDriver](https://github.com/expectedresult/Helpium/wiki/Update-ChromeDriver) page and follow the instructions there.
 
 ### Timeout increase:
