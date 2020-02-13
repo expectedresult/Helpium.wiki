@@ -5,10 +5,12 @@ This page will detail what each field and button does in the main window.
 Clicking this button will create a shortcut called 'Google Chrome' and place this on your desktop. It will configure the shortcut to open Chrome with the debugging port that is set in the settings window.
 ### Start Browser
 This will start an instance of Chrome using the remote debugging port and user data profile set in the settings window.
-### Settings
-This will open the settings window.
 ### Clear highlight
 When an element has been found a red border highlight is put around the element for visual feedback. This will clear all the highlights made on the current page.
+### Settings
+This will open the settings window.
+### Help
+This is a link that will take you to the Helpium Wiki.
 
 ## Finding elements
 ### Selector Type
