@@ -1,6 +1,14 @@
 # What is Helpium?
 Helpium is a GUI helper for finding and interacting with web elements.
 
+## Wiki Contents
+* [Setup](https://github.com/expectedresult/Helpium/wiki/Setup)
+* [Using Helpium](https://github.com/expectedresult/Helpium/wiki/Using-Helpium)
+* [Main Window](https://github.com/expectedresult/Helpium/wiki/Main-window)
+* [Settings Window](https://github.com/expectedresult/Helpium/wiki/Settings-window)
+* [Update ChromeDriver](https://github.com/expectedresult/Helpium/wiki/Update-ChromeDriver)
+* [Troubleshooting](https://github.com/expectedresult/Helpium/wiki/Troubleshooting)
+
 ## Background
 A simple GUI was created to help create automated scripts and debugging any issues you may encounter. This takes away the need to keep re-running your scripts and setting numerous debug points.
 
