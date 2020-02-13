@@ -10,10 +10,11 @@ Helpium is a GUI helper for finding and interacting with web elements.
 * [Troubleshooting](https://github.com/expectedresult/Helpium/wiki/Troubleshooting)
 
 ## Background
-A simple GUI was created to help create automated scripts and debugging any issues you may encounter. This takes away the need to keep re-running your scripts and setting numerous debug points.
+A simple GUI was created to help with creating automated scripts and debugging any issues you may encounter. Having to keep re-running tests to get to certain pages or elements you want to interact with can be an arduous task. Helpium provides the ability to try basic Selenium commands on the fly, without the need to run code within an IDE.
 
 ## Usage
-Helpium will connect with Google Chrome via the debugging port, and run the Selenium commands without the need for an IDE. You will be able to find elements by using the Selenium selectors:
+Helpium will connect to Google Chrome via the debugging port, and allow you to perform your automation actions.  
+You will be able to find elements by using the Selenium selectors:
 * ClassName
 * CssSelector
 * Id
