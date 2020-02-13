@@ -24,4 +24,6 @@ You are able to configure Helpium to use a separate data profile from the defaul
 * In Helpium, click on the 'Start Browser' button.
 
 This will start a Chrome instance using the new profile called 'Helpium' which will be treated separately from the default Chrome instance. You will have to start Chrome from Helpium, or via the command line using the debugging port and user data profile you've set.  
-`<chrome exe path>chrome.exe --remote-debugging-port=<debugging port> --user-data-dir=<profile location>`
+```
+<chrome exe path>chrome.exe --remote-debugging-port=<debugging port> --user-data-dir=<profile location>
+```
