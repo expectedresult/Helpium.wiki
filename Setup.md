@@ -1,4 +1,5 @@
 Download the latest release [here](https://github.com/domlwilliams/Helpium/releases).  
+  
 To start Helpium, unzip the folder and click on the 'Helpium.exe'. You can create a shortcut to your desktop and also pin this to your taskbar for quick starting.
 
 As Chrome needs to be started with the remote debugging port, you have two options on how to use Helpium.
