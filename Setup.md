@@ -11,13 +11,13 @@ Configuring Chrome to always start with the debugging port and leaving the setti
 * Start Helpium and leave all settings as the default values.
 * In Helpium, click on the 'Create Shortcut' button. This will create a shortcut called 'Google Chrome' and place this on your desktop.
 * Unpin Chrome from your Windows taskbar and close any instance of Chrome which is open.
-* Using the newly created shortcut, start Chrome.
-* Pin Chrome to the taskbar.
+* Right-click the shortcut and choose the 'Pin to Start' option.
+* You can now use the desktop shortcut or the Chrome icon in the taskbar to start Chrome.
 
 Whenever Chrome is started via the shortcut, taskbar or within Helpium, it will be started with the remote debugging port.
 
 ## Option two
-You are able to configure Helpium to use a separate data profile from the default in Chrome. The downside of this is you aren't able to connect to your default Chrome instance. You have to ensure you start an instance of Chrome with your specific settings to be able to connect.
+You are able to configure Helpium to use a separate data profile from the default in Chrome. The downside of this is you aren't able to connect to your default Chrome instance. This means you need to intentionally start Chrome with a different data profile. This wouldn't have your bookmarks and personal data so you would be less likely to be using this Chrome instance. Option one is favoured as you will be able to use Helpium whenever you like.
 
 ### Configuration
 * Start Helpium and in the settings window, change the 'User Data Location' from 'C:\Users\%username%\AppData\Local\Google\Chrome\User Data' to 'C:\Users\%username%\AppData\Local\Google\Chrome\Helpium'.
