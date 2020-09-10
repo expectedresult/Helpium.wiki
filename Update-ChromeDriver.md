@@ -1,12 +1,16 @@
-If you need to update the ChromeDriver to a version which is compatible with your installed version of Chrome, follow the steps below.
+By default, Helpium uses ChromeDriver 2.44.0. This was the last version which didn't complain about matching the ChromeDriver with the Chrome version. You can override the ChromeDriver version by specifying the driver you wish to use.
+
+If you want to use a custom ChromeDriver, follow the steps below.
 
 ### Step 1.
 Download the compatible ChromeDriver https://chromedriver.chromium.org/downloads.
 ### Step 2.
-Open Helpium and go to the settings window.
+Unzip the folder and put the ChromeDriver in a location of your choice.
 ### Step 3.
-Click on the 'Open ChromeDriver location' button.
+Open Helpium and go to the settings window.
 ### Step 4.
-Create a folder in this directory which should be named using the first segment of the ChromeDriver.exe version. For example, using ChromeDriver version 80.0.3987.16, you would use the first segment 80 and create a folder called 80.
+Tick the 'Use Custom ChromeDriver' tickbox.
 ### Step 5.
-Place the chromedriver.exe file you downloaded into the new folder you created.
+Click in the 'Custom ChromeDriver Location' field. Select the ChromeDriver you downloaded in step 1.
+### Step 6.
+Click on the 'Save and Close' button.
